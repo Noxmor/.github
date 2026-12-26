@@ -1,0 +1,36 @@
+name: Sync labels
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/labels.yml'
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  labels:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Select labels configuration
+        id: config
+        run: |
+          if [[ -f ".github/labels.yml" ]]; then
+            echo "file=.github/labels.yml" >> "$GITHUB_OUTPUT"
+            echo "Using local labels configuration."
+          else
+            echo "file=https://raw.githubusercontent.com/Noxmor/.github/main/.github/labels.yml" >> "$GITHUB_OUTPUT"
+            echo "Using special .github repository labels configuration."
+          fi
+
+      - name: Synchronize labels
+        uses: klaasnicolaas/action-label-blueprint@v1
+        with:
+          labels-file: ${{ steps.config.outputs.file }}

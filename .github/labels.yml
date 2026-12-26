@@ -1,0 +1,107 @@
+# Default GitHub labels to keep
+
+- name: "accessibility"
+  color: f143ab
+  description: "Barrier affecting people with disabilities"
+
+- name: "duplicate"
+  color: cfd3d7
+  description: "This issue or pull request already exists"
+
+- name: "good first issue"
+  color: 7057ff
+  description: "Good for newcomers"
+
+- name: "help wanted"
+  color: 008672
+  description: "Extra attention is needed"
+
+- name: "invalid"
+  color: e4e669
+  description: "This doesn't seem right"
+
+- name: "question"
+  color: d876e3
+  description: "Further information is requested"
+
+- name: "wontfix"
+  color: "ffffff"
+  description: "This will not be worked on"
+
+# Custom area labels
+
+- name: "area: ci"
+  color: EDEDED
+  description: "Changes to GitHub Actions and CI/CD configuration"
+
+- name: "area: docs"
+  color: EDEDED
+  description: "Changes to GitHub Actions and CI/CD configuration"
+
+- name: "area: tests"
+  color: EDEDED
+  description: "Changes to tests and test infrastructure"
+
+- name: "area: benchmarks"
+  color: EDEDED
+  description: "Changes to performance benchmarks"
+
+- name: "area: examples"
+  color: EDEDED
+  description: "Changes to example code and usage demonstrations"
+
+# Priority labels
+
+- name: "priority: critical"
+  color: B60205
+  description: "Critical issue requiring immediate attention"
+
+- name: "priority: high"
+  color: D93F0B
+  description: "High-impact issue that should be addressed soon"
+
+- name: "priority: medium"
+  color: FBCA04
+  description: "Normal-priority issue"
+
+- name: "priority: low"
+  color: 0E8A16
+  description: "Low-impact issue that can be addressed when convenient"
+
+# Custom type labels
+
+- name: "type: chore"
+  color: C5DEF5
+  description: "Performs maintenance that does not fit another type"
+
+- name: "type: ci"
+  color: 006B75
+  description: "Changes CI/CD workflows or automation"
+
+- name: "type: docs"
+  color: 0075CA
+  description: "Adds or updates documentation"
+
+- name: "type: feat"
+  color: 0E8A16
+  description: "Introduces a new feature or capability"
+
+- name: "type: fix"
+  color: D93F0B
+  description: "Fixes a bug or incorrect behavior"
+
+- name: "type: hotfix"
+  color: B60205
+  description: "Urgent fix targeting the main branch"
+
+- name: "type: perf"
+  color: FBCA04
+  description: "Improves performance or resource efficiency"
+
+- name: "type: refactor"
+  color: 8250DF
+  description: "Refactors code without changing external behavior"
+
+- name: "type: test"
+  color: BFDADC
+  description: "Adds or modifies tests and test infrastructure"
