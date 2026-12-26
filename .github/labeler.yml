@@ -1,0 +1,68 @@
+# area labels
+
+"area: benchmarks":
+  - changed-files:
+    - any-glob-to-any-file:
+      - "benchmarks/**"
+
+"area: ci":
+  - changed-files:
+    - any-glob-to-any-file:
+      - ".github/workflows/**"
+      - ".github/actions/**"
+
+"area: docs":
+  - changed-files:
+      - any-glob-to-any-file:
+        - "**/*.md"
+        - "LICENSE"
+
+"area: examples":
+  - changed-files:
+    - any-glob-to-any-file:
+      - "examples/**"
+
+"area: tests":
+  - changed-files:
+    - any-glob-to-any-file:
+      - "tests/**"
+
+# type labels
+
+"type: chore":
+  - head-branch:
+    - "^chore/"
+
+"type: ci":
+  - head-branch:
+    - "^ci/"
+
+"type: docs":
+  - head-branch:
+    - "^docs/"
+
+"type: feat":
+  - head-branch:
+    - "^feat/"
+    - "^feature/"
+
+"type: fix":
+  - head-branch:
+    - "^fix/"
+    - "^bugfix/"
+
+"type: hotfix":
+  - head-branch:
+    - "^hotfix/"
+
+"type: perf":
+  - head-branch:
+    - "^perf/"
+
+"type: refactor":
+  - head-branch:
+    - "^refactor/"
+
+"type: test":
+  - head-branch:
+    - "^test/"

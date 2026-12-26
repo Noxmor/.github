@@ -1,0 +1,38 @@
+name: "Pull Request Labeler"
+
+on:
+  pull_request_target:
+  workflow_call:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  labeler:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/labeler@v7
+
+jobs:
+  labeler:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Select labeler configuration
+        id: config
+        run: |
+          if [[ -f ".github/labeler.yml" ]]; then
+            echo "file=.github/labeler.yml" >> "$GITHUB_OUTPUT"
+            echo "Using local labeler configuration."
+          else
+            echo "file=https://raw.githubusercontent.com/Noxmor/.github/main/.github/labeler.yml" >> "$GITHUB_OUTPUT"
+            echo "Using special .github repository labeler configuration."
+          fi
+
+      - uses: actions/labeler@v7
+        with:
+          configuration-path: ${{ steps.config.outputs.file }}
+
