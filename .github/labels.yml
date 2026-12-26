@@ -50,7 +50,7 @@
   color: "EDEDED"
   description: "Changes to tests and test infrastructure"
 
-# Priority labels
+# Custom priority labels
 
 - name: "priority: critical"
   color: "B60205"
