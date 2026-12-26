@@ -30,6 +30,10 @@
 
 # Custom area labels
 
+- name: "area: benchmarks"
+  color: "EDEDED"
+  description: "Changes to performance benchmarks"
+
 - name: "area: ci"
   color: "EDEDED"
   description: "Changes to GitHub Actions and CI/CD configuration"
@@ -38,17 +42,13 @@
   color: "EDEDED"
   description: "Changes to GitHub Actions and CI/CD configuration"
 
-- name: "area: tests"
-  color: "EDEDED"
-  description: "Changes to tests and test infrastructure"
-
-- name: "area: benchmarks"
-  color: "EDEDED"
-  description: "Changes to performance benchmarks"
-
 - name: "area: examples"
   color: "EDEDED"
   description: "Changes to example code and usage demonstrations"
+
+- name: "area: tests"
+  color: "EDEDED"
+  description: "Changes to tests and test infrastructure"
 
 # Priority labels
 
