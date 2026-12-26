@@ -34,3 +34,4 @@ jobs:
         uses: klaasnicolaas/action-label-blueprint@v1
         with:
           labels-file: ${{ steps.config.outputs.file }}
+          prune: true
