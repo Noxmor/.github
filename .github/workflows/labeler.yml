@@ -22,9 +22,17 @@ jobs:
             echo "file=.github/labeler.yml" >> "$GITHUB_OUTPUT"
             echo "Using local labeler configuration."
           else
-            echo "file=https://raw.githubusercontent.com/Noxmor/.github/main/.github/labeler.yml" >> "$GITHUB_OUTPUT"
+            echo "file=.github-noxmor/.github/labeler.yml" >> "$GITHUB_OUTPUT"
             echo "Using special .github repository labeler configuration."
           fi
+
+      - name: Checkout special .github repository
+        if: steps.config.outputs.path == '.github-noxmor/.github/labeler.yml'
+        uses: actions/checkout@v7
+        with:
+          repository: Noxmor/.github
+          ref: main
+          path: .github-noxmor
 
       - uses: actions/labeler@v7
         with:
