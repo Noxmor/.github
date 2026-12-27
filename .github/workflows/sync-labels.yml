@@ -35,3 +35,5 @@ jobs:
         with:
           labels-file: ${{ steps.config.outputs.file }}
           prune: true
+          prune-ignore: |
+            autorelease:*
