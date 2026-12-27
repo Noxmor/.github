@@ -27,7 +27,7 @@ jobs:
           fi
 
       - name: Checkout special .github repository
-        if: steps.config.outputs.path == '.github-noxmor/.github/labeler.yml'
+        if: steps.config.outputs.file == '.github-noxmor/.github/labeler.yml'
         uses: actions/checkout@v7
         with:
           repository: Noxmor/.github
