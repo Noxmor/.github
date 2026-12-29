@@ -16,7 +16,7 @@ All commits must follow the [Conventional Commits specification](https://www.con
 
 Use the appropriate commit type and a concise, descriptive message.
 
-Where appropriate, use scopes to provide additional context:
+Where appropriate, use scopes to provide additional context.
 
 ## Pull Requests
 
