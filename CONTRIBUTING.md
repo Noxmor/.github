@@ -27,3 +27,8 @@ We use **Squash and merge**, meaning the pull request title becomes the resultin
 Therefore, PR titles must be concise, descriptive, and follow the same formatting conventions as commit messages.
 
 Please ensure that your pull request title accurately summarizes the overall changes introduced by the PR.
+
+When a pull request consists of a single commit, the commit message should
+generally match the pull request title. This helps maintain consistency and
+ensures that the resulting commit message accurately reflects the changes
+introduced.
